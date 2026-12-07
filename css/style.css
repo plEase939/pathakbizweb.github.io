@@ -422,7 +422,7 @@ a:hover {
 .navbar-b.navbar-trans .nav-item,
 .navbar-b.navbar-reduce .nav-item {
   position: relative;
-  padding-right: 10px;
+  padding-right: 0;
   padding-left: 0;
 }
 
@@ -550,6 +550,13 @@ a:hover {
 }
 
 /*--/ Hamburger Navbar /--*/
+
+@media (max-width: 1199.98px) {
+  .navbar-b .navbar-collapse {
+    max-height: calc(100vh - 5rem);
+    overflow-y: auto;
+  }
+}
 
 .navbar-toggler {
   position: relative;
@@ -1214,7 +1221,7 @@ footer .credits a {
 
   .navbar-b.navbar-trans .nav-item,
   .navbar-b.navbar-reduce .nav-item {
-    padding-left: 10px;
+    padding-left: 0;
   }
 
   .navbar-b.navbar-trans .nav-link:before,
@@ -1306,8 +1313,10 @@ a:hover {
 
 .navbar-b.navbar-trans .nav-link,
 .navbar-b.navbar-reduce .nav-link {
-  font-size: 0.9rem;
+  font-size: 0.875rem;
   letter-spacing: 0.04em;
+  padding-left: 0.6rem;
+  padding-right: 0.6rem;
 }
 
 .navbar-b .dropdown-menu {
@@ -1404,6 +1413,7 @@ a:hover {
 .profile-title {
   font-weight: 700;
   letter-spacing: 0.04em;
+  color: #ffffff;
 }
 
 .profile-subtitle {
